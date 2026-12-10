@@ -7,6 +7,7 @@
 *.apk
 *.apks
 *.mpp
+!/aykwi-chess-3.1.mpp
 *.jks
 *.keystore
 *.p12

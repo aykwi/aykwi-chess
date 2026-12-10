@@ -6,8 +6,9 @@
 
 ## Скачать
 
-- [Патч Morphe](https://github.com/aykwi/aykwi-chess/releases/download/v3.1.0/aykwi-chess-3.1.mpp)
-- [Исходники](https://github.com/aykwi/aykwi-chess/releases/download/v3.1.0/aykwi-chess-sources.zip)
+- [Патч Morphe](https://raw.githubusercontent.com/aykwi/aykwi-chess/main/aykwi-chess-3.1.mpp)
+- [Добавить источник в Morphe](https://morphe.software/add-source?github=aykwi/aykwi-chess)
+- [Исходники](https://github.com/aykwi/aykwi-chess/archive/refs/heads/main.zip)
 
 ## Установка
 

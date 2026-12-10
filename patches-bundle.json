@@ -1,7 +1,7 @@
 {
   "version": "3.1.0",
   "description": "aykwi Chess: Stockfish 19, move arrows, AMOLED and Material You.",
-  "download_url": "https://github.com/aykwi/aykwi-chess/releases/download/v3.1.0/aykwi-chess-3.1.mpp",
+  "download_url": "https://raw.githubusercontent.com/aykwi/aykwi-chess/main/aykwi-chess-3.1.mpp",
   "signature_download_url": "",
   "created_at": "2026-12-10T12:12:14"
 }
