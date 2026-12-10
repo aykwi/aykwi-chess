@@ -6,8 +6,6 @@
 
 ## Скачать
 
-- [APK](https://github.com/aykwi/aykwi-chess/releases/download/v3.1.0/aykwi-chess-arm64.apk)
-- [Клон APK](https://github.com/aykwi/aykwi-chess/releases/download/v3.1.0/aykwi-chess-clone-arm64.apk) — устанавливается рядом с оригиналом.
 - [Патч Morphe](https://github.com/aykwi/aykwi-chess/releases/download/v3.1.0/aykwi-chess-3.1.mpp)
 - [Исходники](https://github.com/aykwi/aykwi-chess/releases/download/v3.1.0/aykwi-chess-sources.zip)
 
