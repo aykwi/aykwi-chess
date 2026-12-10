@@ -1,0 +1,2287 @@
+{
+    "version": "3.1.0",
+    "patches": [
+        {
+            "name": "120Hz high refresh rate",
+            "description": "Unlocks highest hardware display refresh rate (90Hz / 120Hz / 144Hz) for ultra-smooth piece dragging and board animations.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "AMOLED black",
+            "description": "Pure black backgrounds instead of chess.com's dark grey, in the newer and the older screens. Switch it in Chess X0R (then restart the app).",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Accent color",
+            "description": "Your own colour in place of chess.com's green, chosen in Chess X0R → Accent color: buttons, highlights, icons and text of the app.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "All-square coordinates",
+            "description": "Adds an All-square coordinates toggle in Chess X0R and the Quick Menu that shows subtle a1–h8 notation on every square of the board.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "App logs",
+            "description": "Keeps the app's recent logs on this phone and shows them in Chess X0R, so a bug report can include what happened before the app restarted. The log screen does not work with root mounting.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Arcade animations",
+            "description": "Adds the chess.com website's Arcade piece animations to the classic board (live games and the Puzzle Rush, Puzzle Battle, Learning and Review puzzle modes): light trails, bursts when a piece is picked up, dropped or captured, a flash on check, outlined last-move squares and animated move hints. The newer board used by bot games, the Daily Puzzle, Solve Puzzles and Lichess Puzzles is not covered yet. Switch it in Chess X0R.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Arrows in games",
+            "description": "Adds manual finger-drawn planning Arrows and Clear buttons to game bars, just like right-clicking on Chess.com web.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Arrows in reviews",
+            "description": "Adds Arrows and Clear to Game Review's bottom bar. While Arrows is on, dragging on the board draws an arrow and tapping marks a square, as on the website, and pieces don't move. Clear joins Arrows while drawing and folds away when it is switched off, so the bar keeps its space.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Audio volume & quiet study mode",
+            "description": "Independent software volume control (0%–100%) for chess move sounds without changing system or music volume.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Biometric / PIN app lock & Recents shield",
+            "description": "Protects Chess.com with Biometric/PIN authentication, configurable relock grace delay, and FLAG_SECURE Recents privacy.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Blindfold mode",
+            "description": "Hides all piece sprites on the board while keeping squares, coordinates and legal moves active for blindfold training.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Block telemetry & trackers",
+            "description": "Blocks AppsFlyer attribution, analytics event beacons, and invasive AD_ID permissions while keeping game sync and history intact.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Board colors",
+            "description": "Choose the board's square colours: your own, or one of chess.com's colour themes, on every board of the app. In Chess X0R → Board colors.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Chess X0R settings",
+            "description": "Adds the bilingual (VI/EN) Chess X0R Studio hub at the top of the More tab and via zaxor-chess://settings.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Clone aykwi Chess",
+            "description": "Renames the app to com.chess.aykwi so it installs next to the real Chess.com app instead of over it. Leave it off to keep updating your current install.",
+            "default": false,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": null,
+                    "apkFileType": null,
+                    "appIconColor": null,
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Color-blind safe board & arrow palette (Okabe-Ito)",
+            "description": "Applies the scientifically validated Okabe-Ito color-blind safe palette to board highlights, check indicators, and manual arrows for maximum deuteranopia/protanopia/tritanopia clarity, restoring stock colors when OFF.",
+            "default": false,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Curated dark theme palettes",
+            "description": "Extends AMOLED black with 6 hand-tuned dark palettes: Pitch Black, Catppuccin Mocha, Nord, Dracula, Tokyo Night & Forest.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Custom UI font scale & high-contrast coordinates",
+            "description": "Independent UI typography scaling (85%–135%) across both Compose and XML views plus high-contrast board coordinate labels.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Custom app name",
+            "description": "Changes Chess.com's launcher display name (default: Chess X0R).",
+            "default": false,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": [
+                {
+                    "key": "appName",
+                    "title": "App name",
+                    "description": "Launcher display name for the patched Chess.com app.",
+                    "required": true,
+                    "type": "java.lang.String (Kotlin reflection is not available)",
+                    "default": "Chess X0R",
+                    "values": null
+                }
+            ]
+        },
+        {
+            "name": "Custom board sound packs",
+            "description": "Live-switchable synthesized board audio packs (Wooden OTB, Lichess Crisp, Marble, Soft Felt, Retro 8-bit) mapped per chess event.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Customize Home screen",
+            "description": "Choose which tiles and sections the Home screen shows, and the order of the tiles.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Customize bottom bar",
+            "description": "Choose the tabs between Home and More (Puzzles, Learn, Watch, Bots, Train) and their order, in Chess X0R → Bottom bar.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Disable Play Store auto-updates",
+            "description": "Bumps AndroidManifest versionCode to 2147483647 so Google Play Store never silently overwrites your patched Chess.com build.",
+            "default": false,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Disable move haptics",
+            "description": "Independently disables move, capture, and check vibrations inside Chess.com without affecting system haptics.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Discord Rich Presence",
+            "description": "Opt-in Discord status showing what you are doing on Chess.com (game, review, or puzzles) via Discord's official OAuth page.",
+            "default": false,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Double-back exit guard",
+            "description": "Requires pressing Back twice within 2 seconds on Home and live games to prevent accidental exits.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Find the computer on the network",
+            "description": "Adds Find on the network to its own settings page: it sweeps the phone's Wi-Fi and fills in the address sf-bridge answers on, keeps the addresses that worked, and lets a review find the computer by itself when the set address no longer answers. In a guest, office or co-working network the devices are often kept apart, and then nothing is found. Needs Game Review on your computer, from this bundle.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Fix EMUI adaptive launcher icon",
+            "description": "Keeps the launcher icon the system returned when it is not a plain AdaptiveIconDrawable, preventing crashes on EMUI and custom launchers.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Game Review on your computer",
+            "description": "Adds Stockfish on your computer to Game Review: the same review, searched there over Wi-Fi by sf-bridge, much faster than on the phone. The settings have the computer's address and token, its own depth and thread count, a connection test and a benchmark. Selected by default. Needs Unlimited Game Review from this bundle: select both patches, and do not also select Unlimited Game Review from another source - two of them cannot be applied to one app, the second one fails.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Global Crash Handler",
+            "description": "Catches uncaught exceptions and displays a custom crash screen with details to report issues. The crash screen does not work with root mounting; Android shows its own dialog instead.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Grayscale monochrome study mode",
+            "description": "Applies a GPU hardware B&W grayscale layer across Chess.com for calm late-night tactics and visual focus without eye glare.",
+            "default": false,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Great and Brilliant moves analysis",
+            "description": "Marks chess.com's Great (!) and Brilliant (!!) moves in a review by Local Stockfish or by Stockfish on your computer: the engine's own best move when it was the only one that kept the position good, and a best or nearly best move that offers material for good. It needs the engine's second-best line, so a review asks for two lines at once (MultiPV 2) - no extra time at the same node budget, but the best line ends a ply or two shallower. Selected by default. Needs Unlimited Game Review from this bundle: select both patches, and do not also select Unlimited Game Review from another source - two of them cannot be applied to one app, the second one fails.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Hide Premium-only content",
+            "description": "Free accounts no longer see what only Premium members can use: Premium-only bots are not listed, and the Premium toolbar button, the Home and More banners and the Settings Upgrade row, the Home diamond, the sale banner and More's Membership row are gone. Nothing is unlocked.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "High-contrast low-time clock accessibility boost",
+            "description": "Enhances chess clock readability and low-time urgency cues to WCAG AA/AAA contrast ratios during time scrambles and cleanly restores original clock styling when OFF.",
+            "default": false,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Keep screen on",
+            "description": "Keeps the screen awake whenever Chess.com is open. Switch it in Chess X0R.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Lichess Cloud Eval & Syzygy Tablebase",
+            "description": "Enables fast Lichess Cloud Eval (depth 30+) and 7-piece Syzygy endgame tablebase lookup for post-game analysis.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Lichess Puzzles",
+            "description": "Puzzles from Lichess becomes the Puzzles tab's big button, with chess.com's Solve Puzzles above it. Lichess's puzzles play in chess.com's own puzzle screen (board, coach, sounds), rated on the phone the way Lichess rates them; nothing is sent to chess.com.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Limits as toasts",
+            "description": "When a free limit is reached (Game Review, puzzles, lessons, drills, videos…) a short toast says so instead of a full-screen Premium offer, and promotional pop-ups are not shown. Nothing is unlocked: the limits stay exactly as they are.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Local cosmetic title flair",
+            "description": "100% offline local-only cosmetic title badge (GM, IM, FM, X0R...) next to your own username. Zero external server calls.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Local session stats & Tilt Guard",
+            "description": "100% offline local tracker for play time, game/puzzle/review counts, and configurable Tilt-Guard break reminders.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Night dimmer & blue-light filter",
+            "description": "Non-interactive OLED sub-1% night dimmer and warm amber blue-light filter with optional dusk-to-dawn schedule.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "No ads",
+            "description": "Banner, full-screen and game-over ads are not loaded or shown, and neither are their Remove Ads links: the app's own \"ads enabled\" state and the account's show-ads flag, which are off for members, stay off.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "No rating prompts",
+            "description": "The app doesn't ask you to rate it on Google Play. Switch it in Chess X0R.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Offline ECO opening identifier & Masters Explorer",
+            "description": "Transposition-proof offline ECO opening book badge and live Lichess Masters Explorer on finished/archived/analysis screens only.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Offline opening repertoire notes",
+            "description": "Adds an offline personal opening repertoire & endgame study flashcards vault (max 64 ECO-tagged lines with PGN-style export). Strictly study-only, never active in live games.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Offline post-game PGN & study notes vault",
+            "description": "Saves up to 64 finished/archived PGN games and personal post-game annotations locally on-device with clean PGN study pack export. Strictly post-game/archived/standalone fair-play only.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Orientation lock & immersive fullscreen",
+            "description": "Adds Portrait/Landscape orientation locking and Immersive fullscreen mode toggle in Chess X0R settings.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Outdoor board brightness boost",
+            "description": "Boosts window screen brightness (50-100%) on Chess.com board screens for bright sunlight readability and restores system brightness on exit.",
+            "default": false,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Per-app HTTP & SOCKS5 proxy router",
+            "description": "Routes in-app Java HTTP/SOCKS5 network calls through your custom proxy host/port while automatically bypassing localhost and LAN subnets so sf-bridge keeps working.",
+            "default": false,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Post-game FEN & Lichess export",
+            "description": "One-tap FEN copy and Open-in-Lichess-Analysis pill on finished/archived/analysis screens only (never active in live games).",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Post-game FEN study bookmarks vault",
+            "description": "Bookmark interesting finished/review positions with ECO tags and personal study notes locally (up to 64) and export multi-game PGN study packs. Strictly post-game only.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Sanitize shared links",
+            "description": "Automatically strips utm_*, ref, fbclid, and marketing tracking query parameters from shared Chess.com links.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Session fatigue & tilt-break reminder timer",
+            "description": "Tracks continuous Chess.com foreground play duration locally and displays a gentle non-blocking tilt-break reminder after your configured session limit with zero telemetry.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Speak coordinates & move notation (TTS)",
+            "description": "Speaks tapped squares and played moves aloud in English or Vietnamese via Android TextToSpeech.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Stockfish analysis",
+            "description": "Stockfish 19 on your phone, offline (arm64-v8a and x86_64): best-move arrows on finished games, the analysis boards, the game explorer and Game Review (in a Lichess review, on the moves Lichess didn't mark), and an eval bar where chess.com has none of its own. It never shows while a game is being played or in puzzles. Patching downloads Stockfish 19 (80 MB per engine) while it runs, so it needs internet.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": [
+                {
+                    "key": "stockfishEngine",
+                    "title": "Engine build",
+                    "description": "Which native ABIs get an engine. Every ABI follows whichever build of the app is installed; picking one leaves out the other's 80 MB download.",
+                    "required": true,
+                    "type": "java.lang.String (Kotlin reflection is not available)",
+                    "default": "every",
+                    "values": {
+                        "Every native ABI in the app": "every",
+                        "arm64-v8a (phones and tablets)": "arm64-v8a",
+                        "x86_64 (emulators, Windows Subsystem for Android)": "x86_64"
+                    }
+                },
+                {
+                    "key": "stockfishArchive",
+                    "title": "Downloaded Stockfish archive",
+                    "description": "Optional: a Stockfish 19 Android archive downloaded by hand, used instead of the download when this device cannot reach GitHub.",
+                    "required": false,
+                    "type": "java.lang.String (Kotlin reflection is not available)",
+                    "default": null,
+                    "values": null
+                }
+            ]
+        },
+        {
+            "name": "Storage & cache manager",
+            "description": "Adds an in-app storage breakdown and safe one-tap cleaner for caches, Lichess puzzles DB, saved reviews, and logs.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Thermal & battery-aware board animation governor",
+            "description": "Monitors Android thermal status and unplugged low battery (<= 15%) to cap refresh rate to 60Hz and reduce board animation load during hot or low-power sessions, restoring smoothly when cool or OFF.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Time controls under a minute",
+            "description": "The custom time slider goes below one minute: 10, 15, 20, 30 and 45 seconds, with or without increment, the way the website allows. Labels read \"30 sec\" and \"0:30+1\".",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Top-bar long-press Quick Menu",
+            "description": "Long-press the top bar anywhere in Chess.com for instant Zen Mode, Blindfold, Coordinates, Dimmer & Audio toggles.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Unlimited Game Review",
+            "description": "Game Review asks who reviews the game: chess.com, Lichess's servers (online, with your Lichess account) or, with the Stockfish analysis patch, Stockfish on your phone (offline, no daily limit). A Lichess or phone review is scored the Lichess way (accuracy, centipawn loss, and inaccuracies, mistakes and blunders) and shown in chess.com's own review screen. Finished games only; a live game on screen is never analysed.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "Zen / Focus mode",
+            "description": "Hides opponent rating, trophies/leagues, and chat bubbles during matches so you focus purely on the board.",
+            "default": true,
+            "category": null,
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": "Chess X0R: 100% Non-Root, Fair-Play Chess.com suite with offline Stockfish 19 post-game analysis, Lichess puzzles, manual arrows, Zen Mode, 120Hz, AMOLED/6 dark palettes, bilingual VI/EN Studio UI, and privacy hardening.",
+                    "apkFileType": "XAPK",
+                    "appIconColor": "#81B64C",
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        },
+                        {
+                            "version": null,
+                            "versionCodes": null,
+                            "isExperimental": true,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": []
+        },
+        {
+            "name": "aykwi Chess",
+            "description": "aykwi Chess: full board, review, Lichess, study, display, audio and privacy features; adapted GPL components with unified settings.",
+            "default": true,
+            "category": "aykwi · Stockfish",
+            "compatiblePackages": [
+                {
+                    "packageName": "com.chess",
+                    "name": "Chess.com",
+                    "description": null,
+                    "apkFileType": null,
+                    "appIconColor": null,
+                    "signatures": [
+                        "aa8c9ff93efbdc4226a113e49fc9645b2c02092a314305da2d76be6cdf8abfc3"
+                    ],
+                    "formFactor": "MOBILE",
+                    "targets": [
+                        {
+                            "version": "4.10.33-googleplay",
+                            "versionCodes": null,
+                            "isExperimental": false,
+                            "minSdk": 28,
+                            "description": null
+                        }
+                    ]
+                }
+            ],
+            "options": [
+                {
+                    "key": "appName",
+                    "title": "App name",
+                    "description": "Launcher name after patching",
+                    "required": true,
+                    "type": "java.lang.String (Kotlin reflection is not available)",
+                    "default": "Chess · aykwi",
+                    "values": null
+                },
+                {
+                    "key": "icon",
+                    "title": "Launcher icon",
+                    "description": "Icon preset",
+                    "required": true,
+                    "type": "java.lang.String (Kotlin reflection is not available)",
+                    "default": "knight",
+                    "values": {
+                        "Chess knight": "knight",
+                        "Original": "original"
+                    }
+                },
+                {
+                    "key": "customIcon",
+                    "title": "Custom icon PNG",
+                    "description": "Optional square PNG, overrides preset",
+                    "required": false,
+                    "type": "java.lang.String (Kotlin reflection is not available)",
+                    "default": null,
+                    "values": null
+                }
+            ]
+        }
+    ]
+}

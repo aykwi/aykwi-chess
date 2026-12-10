@@ -79,5 +79,6 @@ with zipfile.ZipFile(output, "w", compression=zipfile.ZIP_DEFLATED, compressleve
     for path in sorted(patch_dex.glob("classes*.dex")): dst.writestr(path.name, path.read_bytes())
     dst.writestr("extensions/aykwi-stockfish.mpe", (extension_dex / "classes.dex").read_bytes())
     dst.writestr("NOTICE", (ROOT / "morphe/NOTICE").read_bytes() + b"\nAdapted for aykwi Chess 3.0. Based on KazeXor 1.80.0 (GPL-3.0). Own engine, theme integration and settings hub by aykwi. Source: https://github.com/k4z3x0r/kazexor-patches/tree/162342fc76c7b36a6956154d08568f52895548a3\n")
+run("python3", ROOT / "scripts/generate-patches-list.py", "--bundle", output)
 print("Built Morphe bundle:", output)
 print("SHA-256:", hashlib.sha256(output.read_bytes()).hexdigest())

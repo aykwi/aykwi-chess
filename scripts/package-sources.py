@@ -8,9 +8,12 @@ root = Path(__file__).resolve().parents[1]
 files = set()
 for directory in ("src", "tests", "scripts", "patches", "vendor/stockfish/src", "vendor/stockfish/scripts"):
     files.update(path for path in (root / directory).rglob("*") if path.is_file() and "__pycache__" not in path.parts)
-for name in ("README.md", "MORPHE.md", "FEATURES.md", "SETTINGS.md", "tools/Assemble.java", "tools/VerifyMorpheDex.java",
+for name in ("README.md", "MORPHE.md", "FEATURES.md", "SETTINGS.md", "tools/Assemble.java", "tools/VerifyMorpheDex.java", "tools/GeneratePatchList.kt",
              "vendor/stockfish/Copying.txt", "vendor/stockfish/AUTHORS", "vendor/stockfish/README.md"):
     files.add(root / name)
+for name in ("LICENSE", "NOTICE", "patches-list.json", "patches-bundle.json", "RELEASE.md"):
+    if (root / name).is_file():
+        files.add(root / name)
 if (root / "morphe/.git").exists():
     upstream = subprocess.check_output(["git", "-C", str(root / "morphe"), "ls-files", "-z"]).decode().split("\0")
     files.update(root / "morphe" / name for name in upstream if name)

@@ -11,7 +11,11 @@ fi
 python3 - <<'PY'
 from pathlib import Path
 import hashlib
+import json
 base=Path('dist')
+metadata=json.loads(Path('patches-bundle.json').read_text())
+index=json.loads(Path('patches-list.json').read_text())
+assert index['version']==metadata['version'] and index['patches'], 'Patch catalog index is missing or outdated'
 for line in (base/'aykwi-chess-SHA256SUMS.txt').read_text().splitlines():
  expected,name=line.split('  ',1)
  assert hashlib.sha256((base/name).read_bytes()).hexdigest()==expected, name
